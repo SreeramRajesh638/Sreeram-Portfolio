@@ -1,0 +1,97 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1440 1996" width="1440" height="1996"><defs><marker id="ah" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 z" fill="#1C1B19"/></marker></defs><rect width="1440" height="1996" fill="#F7F5EF"/><rect width="1440" height="380" fill="#DCEFE0"/>
+<text x="80" y="100" font-family="Consolas, Menlo, monospace" font-size="18" font-weight="700" fill="#6B675F" text-anchor="start" letter-spacing="3">IMAGE PROCESSING · MACHINE LEARNING</text>
+<text x="80" y="190" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="64" font-weight="700" fill="#1C1B19" text-anchor="start" letter-spacing="0">Image Localization</text>
+<text x="80" y="248.0" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="28" font-weight="400" fill="#6B675F" text-anchor="start" letter-spacing="0">Working out where a photo was taken and showing it on Google Maps.</text>
+<rect x="80" y="300" width="103.0" height="44" rx="22" fill="#FFFFFF" stroke="#1C1B19" stroke-width="2"/>
+<text x="131.5" y="329" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="18" font-weight="600" fill="#1C1B19" text-anchor="middle" letter-spacing="0">Python</text>
+<rect x="197.0" y="300" width="208.0" height="44" rx="22" fill="#FFFFFF" stroke="#1C1B19" stroke-width="2"/>
+<text x="301.0" y="329" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="18" font-weight="600" fill="#1C1B19" text-anchor="middle" letter-spacing="0">Image processing</text>
+<rect x="419.0" y="300" width="61.0" height="44" rx="22" fill="#FFFFFF" stroke="#1C1B19" stroke-width="2"/>
+<text x="449.5" y="329" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="18" font-weight="600" fill="#1C1B19" text-anchor="middle" letter-spacing="0">ML</text>
+<rect x="494.0" y="300" width="155.5" height="44" rx="22" fill="#FFFFFF" stroke="#1C1B19" stroke-width="2"/>
+<text x="571.75" y="329" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="18" font-weight="600" fill="#1C1B19" text-anchor="middle" letter-spacing="0">Google Maps</text>
+<text x="80" y="450" font-family="Consolas, Menlo, monospace" font-size="16" font-weight="700" fill="#6B675F" text-anchor="start" letter-spacing="3">PIPELINE</text>
+<rect x="80.0" y="478" width="175.0" height="170" rx="22" fill="#FFFFFF" stroke="#1C1B19" stroke-width="2"/>
+<circle cx="114.0" cy="514" r="17" fill="#DCEFE0" stroke="#1C1B19" stroke-width="2"/>
+<text x="114.0" y="520" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="16" font-weight="700" fill="#1C1B19" text-anchor="middle" letter-spacing="0">1</text>
+<text x="100.0" y="570.0" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="21" font-weight="600" fill="#1C1B19" text-anchor="start" letter-spacing="0">Upload image</text>
+<line x1="261.0" y1="563" x2="293.0" y2="563" stroke="#1C1B19" stroke-width="3" marker-end="url(#ah)"/>
+<rect x="301.0" y="478" width="175.0" height="170" rx="22" fill="#FFFFFF" stroke="#1C1B19" stroke-width="2"/>
+<circle cx="335.0" cy="514" r="17" fill="#DCEFE0" stroke="#1C1B19" stroke-width="2"/>
+<text x="335.0" y="520" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="16" font-weight="700" fill="#1C1B19" text-anchor="middle" letter-spacing="0">2</text>
+<text x="321.0" y="570.0" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="21" font-weight="600" fill="#1C1B19" text-anchor="start" letter-spacing="0">Preprocess</text>
+<line x1="482.0" y1="563" x2="514.0" y2="563" stroke="#1C1B19" stroke-width="3" marker-end="url(#ah)"/>
+<rect x="522.0" y="478" width="175.0" height="170" rx="22" fill="#FFFFFF" stroke="#1C1B19" stroke-width="2"/>
+<circle cx="556.0" cy="514" r="17" fill="#DCEFE0" stroke="#1C1B19" stroke-width="2"/>
+<text x="556.0" y="520" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="16" font-weight="700" fill="#1C1B19" text-anchor="middle" letter-spacing="0">3</text>
+<text x="542.0" y="570.0" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="21" font-weight="600" fill="#1C1B19" text-anchor="start" letter-spacing="0">Extract</text>
+<text x="542.0" y="598.35" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="21" font-weight="600" fill="#1C1B19" text-anchor="start" letter-spacing="0">features</text>
+<line x1="703.0" y1="563" x2="735.0" y2="563" stroke="#1C1B19" stroke-width="3" marker-end="url(#ah)"/>
+<rect x="743.0" y="478" width="175.0" height="170" rx="22" fill="#FFFFFF" stroke="#1C1B19" stroke-width="2"/>
+<circle cx="777.0" cy="514" r="17" fill="#DCEFE0" stroke="#1C1B19" stroke-width="2"/>
+<text x="777.0" y="520" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="16" font-weight="700" fill="#1C1B19" text-anchor="middle" letter-spacing="0">4</text>
+<text x="763.0" y="570.0" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="21" font-weight="600" fill="#1C1B19" text-anchor="start" letter-spacing="0">Match</text>
+<text x="763.0" y="598.35" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="21" font-weight="600" fill="#1C1B19" text-anchor="start" letter-spacing="0">against</text>
+<text x="763.0" y="626.7" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="21" font-weight="600" fill="#1C1B19" text-anchor="start" letter-spacing="0">references</text>
+<line x1="924.0" y1="563" x2="956.0" y2="563" stroke="#1C1B19" stroke-width="3" marker-end="url(#ah)"/>
+<rect x="964.0" y="478" width="175.0" height="170" rx="22" fill="#FFFFFF" stroke="#1C1B19" stroke-width="2"/>
+<circle cx="998.0" cy="514" r="17" fill="#DCEFE0" stroke="#1C1B19" stroke-width="2"/>
+<text x="998.0" y="520" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="16" font-weight="700" fill="#1C1B19" text-anchor="middle" letter-spacing="0">5</text>
+<text x="984.0" y="570.0" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="21" font-weight="600" fill="#1C1B19" text-anchor="start" letter-spacing="0">Estimate</text>
+<text x="984.0" y="598.35" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="21" font-weight="600" fill="#1C1B19" text-anchor="start" letter-spacing="0">location</text>
+<line x1="1145.0" y1="563" x2="1177.0" y2="563" stroke="#1C1B19" stroke-width="3" marker-end="url(#ah)"/>
+<rect x="1185.0" y="478" width="175.0" height="170" rx="22" fill="#FFFFFF" stroke="#1C1B19" stroke-width="2"/>
+<circle cx="1219.0" cy="514" r="17" fill="#DCEFE0" stroke="#1C1B19" stroke-width="2"/>
+<text x="1219.0" y="520" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="16" font-weight="700" fill="#1C1B19" text-anchor="middle" letter-spacing="0">6</text>
+<text x="1205.0" y="570.0" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="21" font-weight="600" fill="#1C1B19" text-anchor="start" letter-spacing="0">Show on</text>
+<text x="1205.0" y="598.35" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="21" font-weight="600" fill="#1C1B19" text-anchor="start" letter-spacing="0">Google Maps</text>
+<rect x="80" y="708" width="1280" height="600" rx="28" fill="#FFFFFF" stroke="#1C1B19" stroke-width="2"/><text x="112" y="754" font-family="Consolas, Menlo, monospace" font-size="16" font-weight="700" fill="#6B675F" text-anchor="start" letter-spacing="3">IMAGE → FEATURES → LOCATION</text>
+<rect x="130" y="808" width="380" height="300" rx="18" fill="#F7F5EF" stroke="#1C1B19" stroke-width="2"/>
+<path d="M150 1078 L270 938 L360 1028 L420 968 L490 1078 Z" fill="#DCEFE0" stroke="#1C1B19" stroke-width="2"/>
+<circle cx="430" cy="878" r="30" fill="#FFFFFF" stroke="#1C1B19" stroke-width="2"/>
+<circle cx="290" cy="958" r="9" fill="none" stroke="#C2410C" stroke-width="3"/>
+<circle cx="380" cy="1038" r="9" fill="none" stroke="#C2410C" stroke-width="3"/>
+<circle cx="430" cy="983" r="9" fill="none" stroke="#C2410C" stroke-width="3"/>
+<circle cx="225" cy="1043" r="9" fill="none" stroke="#C2410C" stroke-width="3"/>
+<circle cx="460" cy="1058" r="9" fill="none" stroke="#C2410C" stroke-width="3"/>
+<text x="320" y="1158" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="20" font-weight="600" fill="#6B675F" text-anchor="middle" letter-spacing="0">Uploaded image · keypoints</text>
+<rect x="700" y="798" width="610" height="440" rx="18" fill="#EEF2E6" stroke="#1C1B19" stroke-width="2"/>
+<line x1="700" y1="871.3333333333334" x2="1310" y2="901.3333333333334" stroke="#FFFFFF" stroke-width="10"/>
+<line x1="700" y1="944.6666666666666" x2="1310" y2="974.6666666666666" stroke="#FFFFFF" stroke-width="10"/>
+<line x1="700" y1="1018.0" x2="1310" y2="1048.0" stroke="#FFFFFF" stroke-width="10"/>
+<line x1="700" y1="1091.3333333333333" x2="1310" y2="1121.3333333333333" stroke="#FFFFFF" stroke-width="10"/>
+<line x1="700" y1="1164.6666666666667" x2="1310" y2="1194.6666666666667" stroke="#FFFFFF" stroke-width="10"/>
+<line x1="787.1428571428571" y1="798" x2="767.1428571428571" y2="1238" stroke="#FFFFFF" stroke-width="10"/>
+<line x1="874.2857142857142" y1="798" x2="854.2857142857142" y2="1238" stroke="#FFFFFF" stroke-width="10"/>
+<line x1="961.4285714285714" y1="798" x2="941.4285714285714" y2="1238" stroke="#FFFFFF" stroke-width="10"/>
+<line x1="1048.5714285714284" y1="798" x2="1028.5714285714284" y2="1238" stroke="#FFFFFF" stroke-width="10"/>
+<line x1="1135.7142857142858" y1="798" x2="1115.7142857142858" y2="1238" stroke="#FFFFFF" stroke-width="10"/>
+<line x1="1222.857142857143" y1="798" x2="1202.857142857143" y2="1238" stroke="#FFFFFF" stroke-width="10"/>
+<path d="M740 1198 C 900 1058, 1080 1138, 1280 858" fill="none" stroke="#9CC9E8" stroke-width="18"/>
+<path d="M1090 1058 C 1030 988, 1050 928, 1090 928 C 1130 928, 1150 988, 1090 1058 Z" fill="#E4572E" stroke="#1C1B19" stroke-width="3"/>
+<circle cx="1090" cy="973" r="16" fill="#FFFFFF" stroke="#1C1B19" stroke-width="3"/>
+<text x="1005.0" y="1278" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="20" font-weight="600" fill="#6B675F" text-anchor="middle" letter-spacing="0">Estimated location on Google Maps</text>
+<line x1="520" y1="958" x2="690" y2="958" stroke="#1C1B19" stroke-width="3" stroke-dasharray="8 8" marker-end="url(#ah)"/>
+<text x="605" y="943" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="18" font-weight="600" fill="#6B675F" text-anchor="middle" letter-spacing="0">match</text>
+<text x="80" y="1388" font-family="Consolas, Menlo, monospace" font-size="16" font-weight="700" fill="#6B675F" text-anchor="start" letter-spacing="3">NOTES</text>
+<rect x="80.0" y="1416" width="625.0" height="210" rx="24" fill="#FFFFFF" stroke="#D9D4C7" stroke-width="2"/>
+<rect x="108.0" y="1446" width="14" height="14" rx="4" fill="#DCEFE0" stroke="#1C1B19" stroke-width="2"/>
+<text x="136.0" y="1460" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="24" font-weight="700" fill="#1C1B19" text-anchor="start" letter-spacing="0">Feature extraction</text>
+<text x="108.0" y="1508.0" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="21" font-weight="400" fill="#6B675F" text-anchor="start" letter-spacing="0">Distinctive keypoints and descriptors are pulled</text>
+<text x="108.0" y="1536.35" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="21" font-weight="400" fill="#6B675F" text-anchor="start" letter-spacing="0">from the uploaded image.</text>
+<rect x="735.0" y="1416" width="625.0" height="210" rx="24" fill="#FFFFFF" stroke="#D9D4C7" stroke-width="2"/>
+<rect x="763.0" y="1446" width="14" height="14" rx="4" fill="#DCEFE0" stroke="#1C1B19" stroke-width="2"/>
+<text x="791.0" y="1460" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="24" font-weight="700" fill="#1C1B19" text-anchor="start" letter-spacing="0">Image matching</text>
+<text x="763.0" y="1508.0" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="21" font-weight="400" fill="#6B675F" text-anchor="start" letter-spacing="0">Features are compared with reference images to find</text>
+<text x="763.0" y="1536.35" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="21" font-weight="400" fill="#6B675F" text-anchor="start" letter-spacing="0">the closest real-world match.</text>
+<rect x="80.0" y="1656" width="625.0" height="210" rx="24" fill="#FFFFFF" stroke="#D9D4C7" stroke-width="2"/>
+<rect x="108.0" y="1686" width="14" height="14" rx="4" fill="#DCEFE0" stroke="#1C1B19" stroke-width="2"/>
+<text x="136.0" y="1700" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="24" font-weight="700" fill="#1C1B19" text-anchor="start" letter-spacing="0">Maps integration</text>
+<text x="108.0" y="1748.0" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="21" font-weight="400" fill="#6B675F" text-anchor="start" letter-spacing="0">The estimated location is plotted on Google Maps so</text>
+<text x="108.0" y="1776.35" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="21" font-weight="400" fill="#6B675F" text-anchor="start" letter-spacing="0">the result is easy to check.</text>
+<rect x="735.0" y="1656" width="625.0" height="210" rx="24" fill="#FFFFFF" stroke="#D9D4C7" stroke-width="2"/>
+<rect x="763.0" y="1686" width="14" height="14" rx="4" fill="#DCEFE0" stroke="#1C1B19" stroke-width="2"/>
+<text x="791.0" y="1700" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="24" font-weight="700" fill="#1C1B19" text-anchor="start" letter-spacing="0">User experience</text>
+<text x="763.0" y="1748.0" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="21" font-weight="400" fill="#6B675F" text-anchor="start" letter-spacing="0">A simple upload-and-see layout keeps the flow clear</text>
+<text x="763.0" y="1776.35" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="21" font-weight="400" fill="#6B675F" text-anchor="start" letter-spacing="0">for non-technical users.</text>
+<text x="720.0" y="1956" font-family="Consolas, Menlo, monospace" font-size="16" font-weight="600" fill="#6B675F" text-anchor="middle" letter-spacing="2">Diagram of the approach · Sreeram Rajesh</text></svg>

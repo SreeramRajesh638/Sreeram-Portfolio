@@ -1,0 +1,148 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1440 2296" width="1440" height="2296"><defs><marker id="ah" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 z" fill="#1C1B19"/></marker></defs><rect width="1440" height="2296" fill="#F7F5EF"/><rect width="1440" height="380" fill="#FBE3D6"/>
+<text x="80" y="100" font-family="Consolas, Menlo, monospace" font-size="18" font-weight="700" fill="#6B675F" text-anchor="start" letter-spacing="3">FULL-STACK · WEB</text>
+<text x="80" y="190" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="64" font-weight="700" fill="#1C1B19" text-anchor="start" letter-spacing="0">Web Apps</text>
+<text x="80" y="248.0" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="28" font-weight="400" fill="#6B675F" text-anchor="start" letter-spacing="0">Three client-style web apps: a counseling service, a custom bakery and a food</text>
+<text x="80" y="285.8" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="28" font-weight="400" fill="#6B675F" text-anchor="start" letter-spacing="0">ordering site.</text>
+<rect x="80" y="300" width="92.5" height="44" rx="22" fill="#FFFFFF" stroke="#1C1B19" stroke-width="2"/>
+<text x="126.25" y="329" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="18" font-weight="600" fill="#1C1B19" text-anchor="middle" letter-spacing="0">HTML5</text>
+<rect x="186.5" y="300" width="82.0" height="44" rx="22" fill="#FFFFFF" stroke="#1C1B19" stroke-width="2"/>
+<text x="227.5" y="329" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="18" font-weight="600" fill="#1C1B19" text-anchor="middle" letter-spacing="0">CSS3</text>
+<rect x="282.5" y="300" width="145.0" height="44" rx="22" fill="#FFFFFF" stroke="#1C1B19" stroke-width="2"/>
+<text x="355.0" y="329" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="18" font-weight="600" fill="#1C1B19" text-anchor="middle" letter-spacing="0">JavaScript</text>
+<rect x="441.5" y="300" width="124.0" height="44" rx="22" fill="#FFFFFF" stroke="#1C1B19" stroke-width="2"/>
+<text x="503.5" y="329" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="18" font-weight="600" fill="#1C1B19" text-anchor="middle" letter-spacing="0">React.js</text>
+<rect x="579.5" y="300" width="113.5" height="44" rx="22" fill="#FFFFFF" stroke="#1C1B19" stroke-width="2"/>
+<text x="636.25" y="329" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="18" font-weight="600" fill="#1C1B19" text-anchor="middle" letter-spacing="0">Node.js</text>
+<text x="80" y="450" font-family="Consolas, Menlo, monospace" font-size="16" font-weight="700" fill="#6B675F" text-anchor="start" letter-spacing="3">PIPELINE</text>
+<rect x="80.0" y="478" width="219.2" height="170" rx="22" fill="#FFFFFF" stroke="#1C1B19" stroke-width="2"/>
+<circle cx="114.0" cy="514" r="17" fill="#FBE3D6" stroke="#1C1B19" stroke-width="2"/>
+<text x="114.0" y="520" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="16" font-weight="700" fill="#1C1B19" text-anchor="middle" letter-spacing="0">1</text>
+<text x="100.0" y="570.0" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="21" font-weight="600" fill="#1C1B19" text-anchor="start" letter-spacing="0">Understand the</text>
+<text x="100.0" y="598.35" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="21" font-weight="600" fill="#1C1B19" text-anchor="start" letter-spacing="0">brief</text>
+<line x1="305.2" y1="563" x2="337.2" y2="563" stroke="#1C1B19" stroke-width="3" marker-end="url(#ah)"/>
+<rect x="345.2" y="478" width="219.2" height="170" rx="22" fill="#FFFFFF" stroke="#1C1B19" stroke-width="2"/>
+<circle cx="379.2" cy="514" r="17" fill="#FBE3D6" stroke="#1C1B19" stroke-width="2"/>
+<text x="379.2" y="520" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="16" font-weight="700" fill="#1C1B19" text-anchor="middle" letter-spacing="0">2</text>
+<text x="365.2" y="570.0" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="21" font-weight="600" fill="#1C1B19" text-anchor="start" letter-spacing="0">Plan pages &amp;</text>
+<text x="365.2" y="598.35" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="21" font-weight="600" fill="#1C1B19" text-anchor="start" letter-spacing="0">content</text>
+<line x1="570.4" y1="563" x2="602.4" y2="563" stroke="#1C1B19" stroke-width="3" marker-end="url(#ah)"/>
+<rect x="610.4" y="478" width="219.2" height="170" rx="22" fill="#FFFFFF" stroke="#1C1B19" stroke-width="2"/>
+<circle cx="644.4" cy="514" r="17" fill="#FBE3D6" stroke="#1C1B19" stroke-width="2"/>
+<text x="644.4" y="520" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="16" font-weight="700" fill="#1C1B19" text-anchor="middle" letter-spacing="0">3</text>
+<text x="630.4" y="570.0" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="21" font-weight="600" fill="#1C1B19" text-anchor="start" letter-spacing="0">Build responsive</text>
+<text x="630.4" y="598.35" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="21" font-weight="600" fill="#1C1B19" text-anchor="start" letter-spacing="0">UI</text>
+<line x1="835.5999999999999" y1="563" x2="867.5999999999999" y2="563" stroke="#1C1B19" stroke-width="3" marker-end="url(#ah)"/>
+<rect x="875.5999999999999" y="478" width="219.2" height="170" rx="22" fill="#FFFFFF" stroke="#1C1B19" stroke-width="2"/>
+<circle cx="909.5999999999999" cy="514" r="17" fill="#FBE3D6" stroke="#1C1B19" stroke-width="2"/>
+<text x="909.5999999999999" y="520" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="16" font-weight="700" fill="#1C1B19" text-anchor="middle" letter-spacing="0">4</text>
+<text x="895.5999999999999" y="570.0" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="21" font-weight="600" fill="#1C1B19" text-anchor="start" letter-spacing="0">Connect data &amp;</text>
+<text x="895.5999999999999" y="598.35" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="21" font-weight="600" fill="#1C1B19" text-anchor="start" letter-spacing="0">forms</text>
+<line x1="1100.8" y1="563" x2="1132.8" y2="563" stroke="#1C1B19" stroke-width="3" marker-end="url(#ah)"/>
+<rect x="1140.8" y="478" width="219.2" height="170" rx="22" fill="#FFFFFF" stroke="#1C1B19" stroke-width="2"/>
+<circle cx="1174.8" cy="514" r="17" fill="#FBE3D6" stroke="#1C1B19" stroke-width="2"/>
+<text x="1174.8" y="520" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="16" font-weight="700" fill="#1C1B19" text-anchor="middle" letter-spacing="0">5</text>
+<text x="1160.8" y="570.0" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="21" font-weight="600" fill="#1C1B19" text-anchor="start" letter-spacing="0">Deploy</text>
+<rect x="80" y="708" width="1280" height="900" rx="28" fill="#FFFFFF" stroke="#1C1B19" stroke-width="2"/><text x="112" y="754" font-family="Consolas, Menlo, monospace" font-size="16" font-weight="700" fill="#6B675F" text-anchor="start" letter-spacing="3">THREE WEB APPS · LAYOUT WIREFRAMES</text>
+<rect x="112.0" y="788" width="360" height="760" rx="18" fill="#FFFFFF" stroke="#1C1B19" stroke-width="2"/>
+<path d="M112.0 806 a18 18 0 0 1 18 -18 h324 a18 18 0 0 1 18 18 v28 h-360 z" fill="#F7F5EF" stroke="#1C1B19" stroke-width="2"/>
+<circle cx="136.0" cy="812" r="6" fill="#FFFFFF" stroke="#1C1B19" stroke-width="1.5"/>
+<circle cx="156.0" cy="812" r="6" fill="#FFFFFF" stroke="#1C1B19" stroke-width="1.5"/>
+<circle cx="176.0" cy="812" r="6" fill="#FFFFFF" stroke="#1C1B19" stroke-width="1.5"/>
+<text x="212.0" y="818" font-family="Consolas, Menlo, monospace" font-size="16" font-weight="600" fill="#6B675F" text-anchor="start" letter-spacing="0">care-app</text>
+<rect x="136.0" y="858" width="312" height="30" rx="8" fill="#F7F5EF"/>
+<rect x="136.0" y="908" width="312" height="230" rx="16" fill="#DDEBF7" stroke="#1C1B19" stroke-width="2"/>
+<text x="160.0" y="978" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="24" font-weight="700" fill="#1C1B19" text-anchor="start" letter-spacing="0">Counseling &amp; Healing</text>
+<rect x="160.0" y="1078" width="140" height="40" rx="20" fill="#1C1B19"/>
+<text x="230.0" y="1104" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="14" font-weight="700" fill="#FFFFFF" text-anchor="middle" letter-spacing="0">Book a session</text>
+<rect x="136.0" y="1168" width="146.0" height="155" rx="14" fill="#FFFFFF" stroke="#D9D4C7" stroke-width="2"/>
+<rect x="150.0" y="1182" width="118.0" height="80" rx="10" fill="#F7F5EF"/>
+<rect x="150.0" y="1276" width="87.6" height="12" rx="6" fill="#D9D4C7"/>
+<rect x="150.0" y="1298" width="58.400000000000006" height="10" rx="5" fill="#D9D4C7"/>
+<rect x="302.0" y="1168" width="146.0" height="155" rx="14" fill="#FFFFFF" stroke="#D9D4C7" stroke-width="2"/>
+<rect x="316.0" y="1182" width="118.0" height="80" rx="10" fill="#F7F5EF"/>
+<rect x="316.0" y="1276" width="87.6" height="12" rx="6" fill="#D9D4C7"/>
+<rect x="316.0" y="1298" width="58.400000000000006" height="10" rx="5" fill="#D9D4C7"/>
+<rect x="136.0" y="1343" width="146.0" height="155" rx="14" fill="#FFFFFF" stroke="#D9D4C7" stroke-width="2"/>
+<rect x="150.0" y="1357" width="118.0" height="80" rx="10" fill="#F7F5EF"/>
+<rect x="150.0" y="1451" width="87.6" height="12" rx="6" fill="#D9D4C7"/>
+<rect x="150.0" y="1473" width="58.400000000000006" height="10" rx="5" fill="#D9D4C7"/>
+<rect x="302.0" y="1343" width="146.0" height="155" rx="14" fill="#FFFFFF" stroke="#D9D4C7" stroke-width="2"/>
+<rect x="316.0" y="1357" width="118.0" height="80" rx="10" fill="#F7F5EF"/>
+<rect x="316.0" y="1451" width="87.6" height="12" rx="6" fill="#D9D4C7"/>
+<rect x="316.0" y="1473" width="58.400000000000006" height="10" rx="5" fill="#D9D4C7"/>
+<rect x="540.0" y="788" width="360" height="760" rx="18" fill="#FFFFFF" stroke="#1C1B19" stroke-width="2"/>
+<path d="M540.0 806 a18 18 0 0 1 18 -18 h324 a18 18 0 0 1 18 18 v28 h-360 z" fill="#F7F5EF" stroke="#1C1B19" stroke-width="2"/>
+<circle cx="564.0" cy="812" r="6" fill="#FFFFFF" stroke="#1C1B19" stroke-width="1.5"/>
+<circle cx="584.0" cy="812" r="6" fill="#FFFFFF" stroke="#1C1B19" stroke-width="1.5"/>
+<circle cx="604.0" cy="812" r="6" fill="#FFFFFF" stroke="#1C1B19" stroke-width="1.5"/>
+<text x="640.0" y="818" font-family="Consolas, Menlo, monospace" font-size="16" font-weight="600" fill="#6B675F" text-anchor="start" letter-spacing="0">bake-app</text>
+<rect x="564.0" y="858" width="312" height="30" rx="8" fill="#F7F5EF"/>
+<rect x="564.0" y="908" width="312" height="230" rx="16" fill="#FBE3D6" stroke="#1C1B19" stroke-width="2"/>
+<text x="588.0" y="978" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="24" font-weight="700" fill="#1C1B19" text-anchor="start" letter-spacing="0">Custom Bakery</text>
+<rect x="588.0" y="1078" width="140" height="40" rx="20" fill="#1C1B19"/>
+<text x="658.0" y="1104" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="14" font-weight="700" fill="#FFFFFF" text-anchor="middle" letter-spacing="0">Order a cake</text>
+<rect x="564.0" y="1168" width="146.0" height="155" rx="14" fill="#FFFFFF" stroke="#D9D4C7" stroke-width="2"/>
+<rect x="578.0" y="1182" width="118.0" height="80" rx="10" fill="#F7F5EF"/>
+<rect x="578.0" y="1276" width="87.6" height="12" rx="6" fill="#D9D4C7"/>
+<rect x="578.0" y="1298" width="58.400000000000006" height="10" rx="5" fill="#D9D4C7"/>
+<rect x="730.0" y="1168" width="146.0" height="155" rx="14" fill="#FFFFFF" stroke="#D9D4C7" stroke-width="2"/>
+<rect x="744.0" y="1182" width="118.0" height="80" rx="10" fill="#F7F5EF"/>
+<rect x="744.0" y="1276" width="87.6" height="12" rx="6" fill="#D9D4C7"/>
+<rect x="744.0" y="1298" width="58.400000000000006" height="10" rx="5" fill="#D9D4C7"/>
+<rect x="564.0" y="1343" width="146.0" height="155" rx="14" fill="#FFFFFF" stroke="#D9D4C7" stroke-width="2"/>
+<rect x="578.0" y="1357" width="118.0" height="80" rx="10" fill="#F7F5EF"/>
+<rect x="578.0" y="1451" width="87.6" height="12" rx="6" fill="#D9D4C7"/>
+<rect x="578.0" y="1473" width="58.400000000000006" height="10" rx="5" fill="#D9D4C7"/>
+<rect x="730.0" y="1343" width="146.0" height="155" rx="14" fill="#FFFFFF" stroke="#D9D4C7" stroke-width="2"/>
+<rect x="744.0" y="1357" width="118.0" height="80" rx="10" fill="#F7F5EF"/>
+<rect x="744.0" y="1451" width="87.6" height="12" rx="6" fill="#D9D4C7"/>
+<rect x="744.0" y="1473" width="58.400000000000006" height="10" rx="5" fill="#D9D4C7"/>
+<rect x="968.0" y="788" width="360" height="760" rx="18" fill="#FFFFFF" stroke="#1C1B19" stroke-width="2"/>
+<path d="M968.0 806 a18 18 0 0 1 18 -18 h324 a18 18 0 0 1 18 18 v28 h-360 z" fill="#F7F5EF" stroke="#1C1B19" stroke-width="2"/>
+<circle cx="992.0" cy="812" r="6" fill="#FFFFFF" stroke="#1C1B19" stroke-width="1.5"/>
+<circle cx="1012.0" cy="812" r="6" fill="#FFFFFF" stroke="#1C1B19" stroke-width="1.5"/>
+<circle cx="1032.0" cy="812" r="6" fill="#FFFFFF" stroke="#1C1B19" stroke-width="1.5"/>
+<text x="1068.0" y="818" font-family="Consolas, Menlo, monospace" font-size="16" font-weight="600" fill="#6B675F" text-anchor="start" letter-spacing="0">food-app</text>
+<rect x="992.0" y="858" width="312" height="30" rx="8" fill="#F7F5EF"/>
+<rect x="992.0" y="908" width="312" height="230" rx="16" fill="#EEF3C9" stroke="#1C1B19" stroke-width="2"/>
+<text x="1016.0" y="978" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="24" font-weight="700" fill="#1C1B19" text-anchor="start" letter-spacing="0">Food Web App</text>
+<rect x="1016.0" y="1078" width="140" height="40" rx="20" fill="#1C1B19"/>
+<text x="1086.0" y="1104" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="14" font-weight="700" fill="#FFFFFF" text-anchor="middle" letter-spacing="0">Order now</text>
+<rect x="992.0" y="1168" width="146.0" height="155" rx="14" fill="#FFFFFF" stroke="#D9D4C7" stroke-width="2"/>
+<rect x="1006.0" y="1182" width="118.0" height="80" rx="10" fill="#F7F5EF"/>
+<rect x="1006.0" y="1276" width="87.6" height="12" rx="6" fill="#D9D4C7"/>
+<rect x="1006.0" y="1298" width="58.400000000000006" height="10" rx="5" fill="#D9D4C7"/>
+<rect x="1158.0" y="1168" width="146.0" height="155" rx="14" fill="#FFFFFF" stroke="#D9D4C7" stroke-width="2"/>
+<rect x="1172.0" y="1182" width="118.0" height="80" rx="10" fill="#F7F5EF"/>
+<rect x="1172.0" y="1276" width="87.6" height="12" rx="6" fill="#D9D4C7"/>
+<rect x="1172.0" y="1298" width="58.400000000000006" height="10" rx="5" fill="#D9D4C7"/>
+<rect x="992.0" y="1343" width="146.0" height="155" rx="14" fill="#FFFFFF" stroke="#D9D4C7" stroke-width="2"/>
+<rect x="1006.0" y="1357" width="118.0" height="80" rx="10" fill="#F7F5EF"/>
+<rect x="1006.0" y="1451" width="87.6" height="12" rx="6" fill="#D9D4C7"/>
+<rect x="1006.0" y="1473" width="58.400000000000006" height="10" rx="5" fill="#D9D4C7"/>
+<rect x="1158.0" y="1343" width="146.0" height="155" rx="14" fill="#FFFFFF" stroke="#D9D4C7" stroke-width="2"/>
+<rect x="1172.0" y="1357" width="118.0" height="80" rx="10" fill="#F7F5EF"/>
+<rect x="1172.0" y="1451" width="87.6" height="12" rx="6" fill="#D9D4C7"/>
+<rect x="1172.0" y="1473" width="58.400000000000006" height="10" rx="5" fill="#D9D4C7"/>
+<text x="80" y="1688" font-family="Consolas, Menlo, monospace" font-size="16" font-weight="700" fill="#6B675F" text-anchor="start" letter-spacing="3">NOTES</text>
+<rect x="80.0" y="1716" width="625.0" height="210" rx="24" fill="#FFFFFF" stroke="#D9D4C7" stroke-width="2"/>
+<rect x="108.0" y="1746" width="14" height="14" rx="4" fill="#FBE3D6" stroke="#1C1B19" stroke-width="2"/>
+<text x="136.0" y="1760" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="24" font-weight="700" fill="#1C1B19" text-anchor="start" letter-spacing="0">Counseling &amp; Healing Services</text>
+<text x="108.0" y="1808.0" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="21" font-weight="400" fill="#6B675F" text-anchor="start" letter-spacing="0">Service pages and a clear path for visitors to reach</text>
+<text x="108.0" y="1836.35" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="21" font-weight="400" fill="#6B675F" text-anchor="start" letter-spacing="0">out or book a session.</text>
+<rect x="735.0" y="1716" width="625.0" height="210" rx="24" fill="#FFFFFF" stroke="#D9D4C7" stroke-width="2"/>
+<rect x="763.0" y="1746" width="14" height="14" rx="4" fill="#FBE3D6" stroke="#1C1B19" stroke-width="2"/>
+<text x="791.0" y="1760" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="24" font-weight="700" fill="#1C1B19" text-anchor="start" letter-spacing="0">Custom Bakery Concept</text>
+<text x="763.0" y="1808.0" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="21" font-weight="400" fill="#6B675F" text-anchor="start" letter-spacing="0">A product showcase with custom-cake ordering at its</text>
+<text x="763.0" y="1836.35" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="21" font-weight="400" fill="#6B675F" text-anchor="start" letter-spacing="0">centre.</text>
+<rect x="80.0" y="1956" width="625.0" height="210" rx="24" fill="#FFFFFF" stroke="#D9D4C7" stroke-width="2"/>
+<rect x="108.0" y="1986" width="14" height="14" rx="4" fill="#FBE3D6" stroke="#1C1B19" stroke-width="2"/>
+<text x="136.0" y="2000" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="24" font-weight="700" fill="#1C1B19" text-anchor="start" letter-spacing="0">Food Web App</text>
+<text x="108.0" y="2048.0" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="21" font-weight="400" fill="#6B675F" text-anchor="start" letter-spacing="0">Menu browsing and an ordering flow for a food</text>
+<text x="108.0" y="2076.35" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="21" font-weight="400" fill="#6B675F" text-anchor="start" letter-spacing="0">business.</text>
+<rect x="735.0" y="1956" width="625.0" height="210" rx="24" fill="#FFFFFF" stroke="#D9D4C7" stroke-width="2"/>
+<rect x="763.0" y="1986" width="14" height="14" rx="4" fill="#FBE3D6" stroke="#1C1B19" stroke-width="2"/>
+<text x="791.0" y="2000" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="24" font-weight="700" fill="#1C1B19" text-anchor="start" letter-spacing="0">Deployment</text>
+<text x="763.0" y="2048.0" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="21" font-weight="400" fill="#6B675F" text-anchor="start" letter-spacing="0">Hosted on platforms such as Netlify, Vercel, Render</text>
+<text x="763.0" y="2076.35" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="21" font-weight="400" fill="#6B675F" text-anchor="start" letter-spacing="0">or Hostinger.</text>
+<text x="720.0" y="2256" font-family="Consolas, Menlo, monospace" font-size="16" font-weight="600" fill="#6B675F" text-anchor="middle" letter-spacing="2">Diagram of the approach · Sreeram Rajesh</text></svg>

@@ -1,0 +1,86 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1440 1776" width="1440" height="1776"><defs><marker id="ah" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 z" fill="#1C1B19"/></marker></defs><rect width="1440" height="1776" fill="#F7F5EF"/><rect width="1440" height="380" fill="#EEF3C9"/>
+<text x="80" y="100" font-family="Consolas, Menlo, monospace" font-size="18" font-weight="700" fill="#6B675F" text-anchor="start" letter-spacing="3">REINFORCEMENT LEARNING</text>
+<text x="80" y="190" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="64" font-weight="700" fill="#1C1B19" text-anchor="start" letter-spacing="0">RL Game</text>
+<text x="80" y="248.0" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="28" font-weight="400" fill="#6B675F" text-anchor="start" letter-spacing="0">An agent that learns to play a game by trial, error and reward.</text>
+<rect x="80" y="300" width="103.0" height="44" rx="22" fill="#FFFFFF" stroke="#1C1B19" stroke-width="2"/>
+<text x="131.5" y="329" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="18" font-weight="600" fill="#1C1B19" text-anchor="middle" letter-spacing="0">Python</text>
+<rect x="197.0" y="300" width="271.0" height="44" rx="22" fill="#FFFFFF" stroke="#1C1B19" stroke-width="2"/>
+<text x="332.5" y="329" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="18" font-weight="600" fill="#1C1B19" text-anchor="middle" letter-spacing="0">Reinforcement learning</text>
+<text x="80" y="450" font-family="Consolas, Menlo, monospace" font-size="16" font-weight="700" fill="#6B675F" text-anchor="start" letter-spacing="3">PIPELINE</text>
+<rect x="80.0" y="478" width="219.2" height="170" rx="22" fill="#FFFFFF" stroke="#1C1B19" stroke-width="2"/>
+<circle cx="114.0" cy="514" r="17" fill="#EEF3C9" stroke="#1C1B19" stroke-width="2"/>
+<text x="114.0" y="520" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="16" font-weight="700" fill="#1C1B19" text-anchor="middle" letter-spacing="0">1</text>
+<text x="100.0" y="570.0" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="21" font-weight="600" fill="#1C1B19" text-anchor="start" letter-spacing="0">Observe state</text>
+<line x1="305.2" y1="563" x2="337.2" y2="563" stroke="#1C1B19" stroke-width="3" marker-end="url(#ah)"/>
+<rect x="345.2" y="478" width="219.2" height="170" rx="22" fill="#FFFFFF" stroke="#1C1B19" stroke-width="2"/>
+<circle cx="379.2" cy="514" r="17" fill="#EEF3C9" stroke="#1C1B19" stroke-width="2"/>
+<text x="379.2" y="520" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="16" font-weight="700" fill="#1C1B19" text-anchor="middle" letter-spacing="0">2</text>
+<text x="365.2" y="570.0" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="21" font-weight="600" fill="#1C1B19" text-anchor="start" letter-spacing="0">Choose action</text>
+<line x1="570.4" y1="563" x2="602.4" y2="563" stroke="#1C1B19" stroke-width="3" marker-end="url(#ah)"/>
+<rect x="610.4" y="478" width="219.2" height="170" rx="22" fill="#FFFFFF" stroke="#1C1B19" stroke-width="2"/>
+<circle cx="644.4" cy="514" r="17" fill="#EEF3C9" stroke="#1C1B19" stroke-width="2"/>
+<text x="644.4" y="520" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="16" font-weight="700" fill="#1C1B19" text-anchor="middle" letter-spacing="0">3</text>
+<text x="630.4" y="570.0" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="21" font-weight="600" fill="#1C1B19" text-anchor="start" letter-spacing="0">Get reward</text>
+<line x1="835.5999999999999" y1="563" x2="867.5999999999999" y2="563" stroke="#1C1B19" stroke-width="3" marker-end="url(#ah)"/>
+<rect x="875.5999999999999" y="478" width="219.2" height="170" rx="22" fill="#FFFFFF" stroke="#1C1B19" stroke-width="2"/>
+<circle cx="909.5999999999999" cy="514" r="17" fill="#EEF3C9" stroke="#1C1B19" stroke-width="2"/>
+<text x="909.5999999999999" y="520" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="16" font-weight="700" fill="#1C1B19" text-anchor="middle" letter-spacing="0">4</text>
+<text x="895.5999999999999" y="570.0" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="21" font-weight="600" fill="#1C1B19" text-anchor="start" letter-spacing="0">Update policy</text>
+<line x1="1100.8" y1="563" x2="1132.8" y2="563" stroke="#1C1B19" stroke-width="3" marker-end="url(#ah)"/>
+<rect x="1140.8" y="478" width="219.2" height="170" rx="22" fill="#FFFFFF" stroke="#1C1B19" stroke-width="2"/>
+<circle cx="1174.8" cy="514" r="17" fill="#EEF3C9" stroke="#1C1B19" stroke-width="2"/>
+<text x="1174.8" y="520" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="16" font-weight="700" fill="#1C1B19" text-anchor="middle" letter-spacing="0">5</text>
+<text x="1160.8" y="570.0" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="21" font-weight="600" fill="#1C1B19" text-anchor="start" letter-spacing="0">Repeat</text>
+<rect x="80" y="708" width="1280" height="620" rx="28" fill="#FFFFFF" stroke="#1C1B19" stroke-width="2"/><text x="112" y="754" font-family="Consolas, Menlo, monospace" font-size="16" font-weight="700" fill="#6B675F" text-anchor="start" letter-spacing="3">AGENT ↔ ENVIRONMENT LOOP</text>
+<rect x="170" y="918" width="260" height="170" rx="24" fill="#EEF3C9" stroke="#1C1B19" stroke-width="2"/>
+<text x="300" y="998" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="32" font-weight="700" fill="#1C1B19" text-anchor="middle" letter-spacing="0">Agent</text>
+<text x="300" y="1036" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="20" font-weight="600" fill="#6B675F" text-anchor="middle" letter-spacing="0">policy</text>
+<rect x="820" y="818" width="74" height="74" rx="10" fill="#F7F5EF" stroke="#1C1B19" stroke-width="1.5"/>
+<rect x="900" y="818" width="74" height="74" rx="10" fill="#F7F5EF" stroke="#1C1B19" stroke-width="1.5"/>
+<rect x="980" y="818" width="74" height="74" rx="10" fill="#F7F5EF" stroke="#1C1B19" stroke-width="1.5"/>
+<rect x="1060" y="818" width="74" height="74" rx="10" fill="#F7F5EF" stroke="#1C1B19" stroke-width="1.5"/>
+<rect x="1140" y="818" width="74" height="74" rx="10" fill="#1C1B19" stroke="#1C1B19" stroke-width="1.5"/>
+<rect x="1220" y="818" width="74" height="74" rx="10" fill="#F7F5EF" stroke="#1C1B19" stroke-width="1.5"/>
+<rect x="820" y="898" width="74" height="74" rx="10" fill="#F7F5EF" stroke="#1C1B19" stroke-width="1.5"/>
+<rect x="900" y="898" width="74" height="74" rx="10" fill="#F7F5EF" stroke="#1C1B19" stroke-width="1.5"/>
+<rect x="980" y="898" width="74" height="74" rx="10" fill="#1C1B19" stroke="#1C1B19" stroke-width="1.5"/>
+<rect x="1060" y="898" width="74" height="74" rx="10" fill="#F7F5EF" stroke="#1C1B19" stroke-width="1.5"/>
+<rect x="1140" y="898" width="74" height="74" rx="10" fill="#F7F5EF" stroke="#1C1B19" stroke-width="1.5"/>
+<rect x="1220" y="898" width="74" height="74" rx="10" fill="#F7F5EF" stroke="#1C1B19" stroke-width="1.5"/>
+<rect x="820" y="978" width="74" height="74" rx="10" fill="#F7F5EF" stroke="#1C1B19" stroke-width="1.5"/>
+<rect x="900" y="978" width="74" height="74" rx="10" fill="#F7F5EF" stroke="#1C1B19" stroke-width="1.5"/>
+<rect x="980" y="978" width="74" height="74" rx="10" fill="#1C1B19" stroke="#1C1B19" stroke-width="1.5"/>
+<rect x="1060" y="978" width="74" height="74" rx="10" fill="#F7F5EF" stroke="#1C1B19" stroke-width="1.5"/>
+<rect x="1140" y="978" width="74" height="74" rx="10" fill="#F7F5EF" stroke="#1C1B19" stroke-width="1.5"/>
+<rect x="1220" y="978" width="74" height="74" rx="10" fill="#F7F5EF" stroke="#1C1B19" stroke-width="1.5"/>
+<rect x="820" y="1058" width="74" height="74" rx="10" fill="#F7F5EF" stroke="#1C1B19" stroke-width="1.5"/>
+<rect x="900" y="1058" width="74" height="74" rx="10" fill="#F7F5EF" stroke="#1C1B19" stroke-width="1.5"/>
+<rect x="980" y="1058" width="74" height="74" rx="10" fill="#F7F5EF" stroke="#1C1B19" stroke-width="1.5"/>
+<rect x="1060" y="1058" width="74" height="74" rx="10" fill="#F7F5EF" stroke="#1C1B19" stroke-width="1.5"/>
+<rect x="1140" y="1058" width="74" height="74" rx="10" fill="#1C1B19" stroke="#1C1B19" stroke-width="1.5"/>
+<rect x="1220" y="1058" width="74" height="74" rx="10" fill="#F7F5EF" stroke="#1C1B19" stroke-width="1.5"/>
+<rect x="820" y="1138" width="74" height="74" rx="10" fill="#F7F5EF" stroke="#1C1B19" stroke-width="1.5"/>
+<rect x="900" y="1138" width="74" height="74" rx="10" fill="#F7F5EF" stroke="#1C1B19" stroke-width="1.5"/>
+<rect x="980" y="1138" width="74" height="74" rx="10" fill="#F7F5EF" stroke="#1C1B19" stroke-width="1.5"/>
+<rect x="1060" y="1138" width="74" height="74" rx="10" fill="#F7F5EF" stroke="#1C1B19" stroke-width="1.5"/>
+<rect x="1140" y="1138" width="74" height="74" rx="10" fill="#F7F5EF" stroke="#1C1B19" stroke-width="1.5"/>
+<rect x="1220" y="1138" width="74" height="74" rx="10" fill="#9BD7A6" stroke="#1C1B19" stroke-width="1.5"/>
+<circle cx="857" cy="1175" r="24" fill="#EEF3C9" stroke="#1C1B19" stroke-width="3"/>
+<text x="1257" y="1183" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="28" font-weight="700" fill="#1C1B19" text-anchor="middle" letter-spacing="0">★</text>
+<text x="1057" y="1258" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="20" font-weight="600" fill="#6B675F" text-anchor="middle" letter-spacing="0">Game environment</text>
+<path d="M430 948 C 580 838, 680 838, 800 908" fill="none" stroke="#1C1B19" stroke-width="3" marker-end="url(#ah)"/>
+<text x="615" y="848" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="22" font-weight="700" fill="#1C1B19" text-anchor="middle" letter-spacing="0">action</text>
+<path d="M800 1128 C 680 1208, 580 1208, 430 1068" fill="none" stroke="#1C1B19" stroke-width="3" marker-end="url(#ah)"/>
+<text x="615" y="1208" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="22" font-weight="700" fill="#1C1B19" text-anchor="middle" letter-spacing="0">next state + reward</text>
+<text x="80" y="1408" font-family="Consolas, Menlo, monospace" font-size="16" font-weight="700" fill="#6B675F" text-anchor="start" letter-spacing="3">NOTES</text>
+<rect x="80.0" y="1436" width="625.0" height="210" rx="24" fill="#FFFFFF" stroke="#D9D4C7" stroke-width="2"/>
+<rect x="108.0" y="1466" width="14" height="14" rx="4" fill="#EEF3C9" stroke="#1C1B19" stroke-width="2"/>
+<text x="136.0" y="1480" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="24" font-weight="700" fill="#1C1B19" text-anchor="start" letter-spacing="0">Learning by reward</text>
+<text x="108.0" y="1528.0" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="21" font-weight="400" fill="#6B675F" text-anchor="start" letter-spacing="0">The agent is not told the rules; it improves by</text>
+<text x="108.0" y="1556.35" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="21" font-weight="400" fill="#6B675F" text-anchor="start" letter-spacing="0">chasing reward and avoiding penalties.</text>
+<rect x="735.0" y="1436" width="625.0" height="210" rx="24" fill="#FFFFFF" stroke="#D9D4C7" stroke-width="2"/>
+<rect x="763.0" y="1466" width="14" height="14" rx="4" fill="#EEF3C9" stroke="#1C1B19" stroke-width="2"/>
+<text x="791.0" y="1480" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="24" font-weight="700" fill="#1C1B19" text-anchor="start" letter-spacing="0">Explore vs exploit</text>
+<text x="763.0" y="1528.0" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="21" font-weight="400" fill="#6B675F" text-anchor="start" letter-spacing="0">Early on it tries random moves, later it relies more</text>
+<text x="763.0" y="1556.35" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="21" font-weight="400" fill="#6B675F" text-anchor="start" letter-spacing="0">on what has worked.</text>
+<text x="720.0" y="1736" font-family="Consolas, Menlo, monospace" font-size="16" font-weight="600" fill="#6B675F" text-anchor="middle" letter-spacing="2">Diagram of the approach · Sreeram Rajesh</text></svg>

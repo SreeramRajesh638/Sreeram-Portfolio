@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1440 1796" width="1440" height="1796"><defs><marker id="ah" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 z" fill="#1C1B19"/></marker></defs><rect width="1440" height="1796" fill="#F7F5EF"/><rect width="1440" height="380" fill="#DCEFE0"/>
+<text x="80" y="100" font-family="Consolas, Menlo, monospace" font-size="18" font-weight="700" fill="#6B675F" text-anchor="start" letter-spacing="3">INTERFACE</text>
+<text x="80" y="190" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="64" font-weight="700" fill="#1C1B19" text-anchor="start" letter-spacing="0">Upload, match, locate</text>
+<text x="80" y="248.0" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="28" font-weight="400" fill="#6B675F" text-anchor="start" letter-spacing="0">A two-panel layout: the image on one side, the map on the other.</text>
+<rect x="80" y="300" width="134.5" height="44" rx="22" fill="#FFFFFF" stroke="#1C1B19" stroke-width="2"/>
+<text x="147.25" y="329" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="18" font-weight="600" fill="#1C1B19" text-anchor="middle" letter-spacing="0">UI layout</text>
+<rect x="228.5" y="300" width="155.5" height="44" rx="22" fill="#FFFFFF" stroke="#1C1B19" stroke-width="2"/>
+<text x="306.25" y="329" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="18" font-weight="600" fill="#1C1B19" text-anchor="middle" letter-spacing="0">Google Maps</text>
+<text x="80" y="450" font-family="Consolas, Menlo, monospace" font-size="16" font-weight="700" fill="#6B675F" text-anchor="start" letter-spacing="3">PIPELINE</text>
+<rect x="80.0" y="478" width="396.0" height="170" rx="22" fill="#FFFFFF" stroke="#1C1B19" stroke-width="2"/>
+<circle cx="114.0" cy="514" r="17" fill="#DCEFE0" stroke="#1C1B19" stroke-width="2"/>
+<text x="114.0" y="520" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="16" font-weight="700" fill="#1C1B19" text-anchor="middle" letter-spacing="0">1</text>
+<text x="100.0" y="570.0" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="21" font-weight="600" fill="#1C1B19" text-anchor="start" letter-spacing="0">Choose image</text>
+<line x1="482.0" y1="563" x2="514.0" y2="563" stroke="#1C1B19" stroke-width="3" marker-end="url(#ah)"/>
+<rect x="522.0" y="478" width="396.0" height="170" rx="22" fill="#FFFFFF" stroke="#1C1B19" stroke-width="2"/>
+<circle cx="556.0" cy="514" r="17" fill="#DCEFE0" stroke="#1C1B19" stroke-width="2"/>
+<text x="556.0" y="520" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="16" font-weight="700" fill="#1C1B19" text-anchor="middle" letter-spacing="0">2</text>
+<text x="542.0" y="570.0" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="21" font-weight="600" fill="#1C1B19" text-anchor="start" letter-spacing="0">Run localization</text>
+<line x1="924.0" y1="563" x2="956.0" y2="563" stroke="#1C1B19" stroke-width="3" marker-end="url(#ah)"/>
+<rect x="964.0" y="478" width="396.0" height="170" rx="22" fill="#FFFFFF" stroke="#1C1B19" stroke-width="2"/>
+<circle cx="998.0" cy="514" r="17" fill="#DCEFE0" stroke="#1C1B19" stroke-width="2"/>
+<text x="998.0" y="520" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="16" font-weight="700" fill="#1C1B19" text-anchor="middle" letter-spacing="0">3</text>
+<text x="984.0" y="570.0" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="21" font-weight="600" fill="#1C1B19" text-anchor="start" letter-spacing="0">Review location</text>
+<rect x="80" y="708" width="1280" height="640" rx="28" fill="#FFFFFF" stroke="#1C1B19" stroke-width="2"/><text x="112" y="754" font-family="Consolas, Menlo, monospace" font-size="16" font-weight="700" fill="#6B675F" text-anchor="start" letter-spacing="3">INTERFACE LAYOUT (WIREFRAME)</text>
+<rect x="130" y="788" width="1180" height="520" rx="18" fill="#FFFFFF" stroke="#1C1B19" stroke-width="2"/>
+<path d="M130 806 a18 18 0 0 1 18 -18 h1144 a18 18 0 0 1 18 18 v28 h-1180 z" fill="#F7F5EF" stroke="#1C1B19" stroke-width="2"/>
+<circle cx="154" cy="812" r="6" fill="#FFFFFF" stroke="#1C1B19" stroke-width="1.5"/>
+<circle cx="174" cy="812" r="6" fill="#FFFFFF" stroke="#1C1B19" stroke-width="1.5"/>
+<circle cx="194" cy="812" r="6" fill="#FFFFFF" stroke="#1C1B19" stroke-width="1.5"/>
+<text x="230" y="818" font-family="Consolas, Menlo, monospace" font-size="16" font-weight="600" fill="#6B675F" text-anchor="start" letter-spacing="0">image-localization</text>
+<rect x="160" y="868" width="420" height="300" rx="18" fill="#F7F5EF" stroke="#1C1B19" stroke-width="2" stroke-dasharray="10 8"/>
+<text x="370" y="1008" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="24" font-weight="700" fill="#1C1B19" text-anchor="middle" letter-spacing="0">Drop an image here</text>
+<text x="370" y="1044" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="18" font-weight="400" fill="#6B675F" text-anchor="middle" letter-spacing="0">JPG / PNG</text>
+<rect x="160" y="1193" width="420" height="64" rx="32" fill="#1C1B19"/>
+<text x="370" y="1233" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="20" font-weight="700" fill="#FFFFFF" text-anchor="middle" letter-spacing="0">Find location</text>
+<rect x="620" y="868" width="660" height="390" rx="18" fill="#EEF2E6" stroke="#1C1B19" stroke-width="2"/>
+<circle cx="950" cy="1048" r="22" fill="#E4572E" stroke="#1C1B19" stroke-width="3"/>
+<rect x="990" y="898" width="260" height="120" rx="14" fill="#FFFFFF" stroke="#1C1B19" stroke-width="2"/>
+<rect x="1014" y="924" width="200" height="12" rx="6" fill="#DCEFE0"/>
+<rect x="1014" y="952" width="150" height="12" rx="6" fill="#D9D4C7"/>
+<rect x="1014" y="980" width="180" height="12" rx="6" fill="#D9D4C7"/>
+<text x="80" y="1428" font-family="Consolas, Menlo, monospace" font-size="16" font-weight="700" fill="#6B675F" text-anchor="start" letter-spacing="3">NOTES</text>
+<rect x="80.0" y="1456" width="625.0" height="210" rx="24" fill="#FFFFFF" stroke="#D9D4C7" stroke-width="2"/>
+<rect x="108.0" y="1486" width="14" height="14" rx="4" fill="#DCEFE0" stroke="#1C1B19" stroke-width="2"/>
+<text x="136.0" y="1500" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="24" font-weight="700" fill="#1C1B19" text-anchor="start" letter-spacing="0">Left panel</text>
+<text x="108.0" y="1548.0" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="21" font-weight="400" fill="#6B675F" text-anchor="start" letter-spacing="0">Drag-and-drop upload with a single clear call to</text>
+<text x="108.0" y="1576.35" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="21" font-weight="400" fill="#6B675F" text-anchor="start" letter-spacing="0">action.</text>
+<rect x="735.0" y="1456" width="625.0" height="210" rx="24" fill="#FFFFFF" stroke="#D9D4C7" stroke-width="2"/>
+<rect x="763.0" y="1486" width="14" height="14" rx="4" fill="#DCEFE0" stroke="#1C1B19" stroke-width="2"/>
+<text x="791.0" y="1500" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="24" font-weight="700" fill="#1C1B19" text-anchor="start" letter-spacing="0">Right panel</text>
+<text x="763.0" y="1548.0" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="21" font-weight="400" fill="#6B675F" text-anchor="start" letter-spacing="0">Map with a pin and a details card for the estimated</text>
+<text x="763.0" y="1576.35" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="21" font-weight="400" fill="#6B675F" text-anchor="start" letter-spacing="0">place.</text>
+<text x="720.0" y="1756" font-family="Consolas, Menlo, monospace" font-size="16" font-weight="600" fill="#6B675F" text-anchor="middle" letter-spacing="2">Diagram of the approach · Sreeram Rajesh</text></svg>

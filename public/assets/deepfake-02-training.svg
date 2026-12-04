@@ -1,0 +1,72 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1440 1726" width="1440" height="1726"><defs><marker id="ah" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 z" fill="#1C1B19"/></marker></defs><rect width="1440" height="1726" fill="#F7F5EF"/><rect width="1440" height="380" fill="#E6E4F7"/>
+<text x="80" y="100" font-family="Consolas, Menlo, monospace" font-size="18" font-weight="700" fill="#6B675F" text-anchor="start" letter-spacing="3">TRAINING WORKFLOW</text>
+<text x="80" y="190" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="64" font-weight="700" fill="#1C1B19" text-anchor="start" letter-spacing="0">Training the model</text>
+<text x="80" y="248.0" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="28" font-weight="400" fill="#6B675F" text-anchor="start" letter-spacing="0">From labelled real and manipulated clips to a trained classifier.</text>
+<rect x="80" y="300" width="92.5" height="44" rx="22" fill="#FFFFFF" stroke="#1C1B19" stroke-width="2"/>
+<text x="126.25" y="329" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="18" font-weight="600" fill="#1C1B19" text-anchor="middle" letter-spacing="0">Keras</text>
+<rect x="186.5" y="300" width="229.0" height="44" rx="22" fill="#FFFFFF" stroke="#1C1B19" stroke-width="2"/>
+<text x="301.0" y="329" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="18" font-weight="600" fill="#1C1B19" text-anchor="middle" letter-spacing="0">Data preprocessing</text>
+<rect x="429.5" y="300" width="145.0" height="44" rx="22" fill="#FFFFFF" stroke="#1C1B19" stroke-width="2"/>
+<text x="502.0" y="329" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="18" font-weight="600" fill="#1C1B19" text-anchor="middle" letter-spacing="0">Evaluation</text>
+<text x="80" y="450" font-family="Consolas, Menlo, monospace" font-size="16" font-weight="700" fill="#6B675F" text-anchor="start" letter-spacing="3">PIPELINE</text>
+<rect x="80.0" y="478" width="219.2" height="170" rx="22" fill="#FFFFFF" stroke="#1C1B19" stroke-width="2"/>
+<circle cx="114.0" cy="514" r="17" fill="#E6E4F7" stroke="#1C1B19" stroke-width="2"/>
+<text x="114.0" y="520" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="16" font-weight="700" fill="#1C1B19" text-anchor="middle" letter-spacing="0">1</text>
+<text x="100.0" y="570.0" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="21" font-weight="600" fill="#1C1B19" text-anchor="start" letter-spacing="0">Collect real &amp;</text>
+<text x="100.0" y="598.35" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="21" font-weight="600" fill="#1C1B19" text-anchor="start" letter-spacing="0">fake clips</text>
+<line x1="305.2" y1="563" x2="337.2" y2="563" stroke="#1C1B19" stroke-width="3" marker-end="url(#ah)"/>
+<rect x="345.2" y="478" width="219.2" height="170" rx="22" fill="#FFFFFF" stroke="#1C1B19" stroke-width="2"/>
+<circle cx="379.2" cy="514" r="17" fill="#E6E4F7" stroke="#1C1B19" stroke-width="2"/>
+<text x="379.2" y="520" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="16" font-weight="700" fill="#1C1B19" text-anchor="middle" letter-spacing="0">2</text>
+<text x="365.2" y="570.0" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="21" font-weight="600" fill="#1C1B19" text-anchor="start" letter-spacing="0">Preprocess &amp;</text>
+<text x="365.2" y="598.35" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="21" font-weight="600" fill="#1C1B19" text-anchor="start" letter-spacing="0">normalise</text>
+<line x1="570.4" y1="563" x2="602.4" y2="563" stroke="#1C1B19" stroke-width="3" marker-end="url(#ah)"/>
+<rect x="610.4" y="478" width="219.2" height="170" rx="22" fill="#FFFFFF" stroke="#1C1B19" stroke-width="2"/>
+<circle cx="644.4" cy="514" r="17" fill="#E6E4F7" stroke="#1C1B19" stroke-width="2"/>
+<text x="644.4" y="520" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="16" font-weight="700" fill="#1C1B19" text-anchor="middle" letter-spacing="0">3</text>
+<text x="630.4" y="570.0" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="21" font-weight="600" fill="#1C1B19" text-anchor="start" letter-spacing="0">Train in Keras</text>
+<line x1="835.5999999999999" y1="563" x2="867.5999999999999" y2="563" stroke="#1C1B19" stroke-width="3" marker-end="url(#ah)"/>
+<rect x="875.5999999999999" y="478" width="219.2" height="170" rx="22" fill="#FFFFFF" stroke="#1C1B19" stroke-width="2"/>
+<circle cx="909.5999999999999" cy="514" r="17" fill="#E6E4F7" stroke="#1C1B19" stroke-width="2"/>
+<text x="909.5999999999999" y="520" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="16" font-weight="700" fill="#1C1B19" text-anchor="middle" letter-spacing="0">4</text>
+<text x="895.5999999999999" y="570.0" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="21" font-weight="600" fill="#1C1B19" text-anchor="start" letter-spacing="0">Validate &amp; tune</text>
+<line x1="1100.8" y1="563" x2="1132.8" y2="563" stroke="#1C1B19" stroke-width="3" marker-end="url(#ah)"/>
+<rect x="1140.8" y="478" width="219.2" height="170" rx="22" fill="#FFFFFF" stroke="#1C1B19" stroke-width="2"/>
+<circle cx="1174.8" cy="514" r="17" fill="#E6E4F7" stroke="#1C1B19" stroke-width="2"/>
+<text x="1174.8" y="520" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="16" font-weight="700" fill="#1C1B19" text-anchor="middle" letter-spacing="0">5</text>
+<text x="1160.8" y="570.0" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="21" font-weight="600" fill="#1C1B19" text-anchor="start" letter-spacing="0">Run inference</text>
+<rect x="80" y="708" width="1280" height="330" rx="28" fill="#FFFFFF" stroke="#1C1B19" stroke-width="2"/><text x="112" y="754" font-family="Consolas, Menlo, monospace" font-size="16" font-weight="700" fill="#6B675F" text-anchor="start" letter-spacing="3">DATA FLOW</text>
+<rect x="130" y="798" width="300" height="76" rx="16" fill="#F7F5EF" stroke="#1C1B19" stroke-width="2"/>
+<text x="280" y="844" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="21" font-weight="600" fill="#1C1B19" text-anchor="middle" letter-spacing="0">Real videos</text>
+<line x1="436" y1="836" x2="540" y2="886" stroke="#1C1B19" stroke-width="3" marker-end="url(#ah)"/>
+<rect x="130" y="898" width="300" height="76" rx="16" fill="#E6E4F7" stroke="#1C1B19" stroke-width="2"/>
+<text x="280" y="944" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="21" font-weight="600" fill="#1C1B19" text-anchor="middle" letter-spacing="0">Manipulated videos</text>
+<line x1="436" y1="936" x2="540" y2="886" stroke="#1C1B19" stroke-width="3" marker-end="url(#ah)"/>
+<rect x="560" y="848" width="448.0" height="76" rx="16" fill="#E6E4F7" stroke="#1C1B19" stroke-width="2"/>
+<text x="784.0" y="894" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="22" font-weight="700" fill="#1C1B19" text-anchor="middle" letter-spacing="0">Train</text>
+<rect x="1016.0" y="848" width="144.0" height="76" rx="16" fill="#FFFFFF" stroke="#1C1B19" stroke-width="2"/>
+<text x="1088.0" y="894" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="22" font-weight="700" fill="#1C1B19" text-anchor="middle" letter-spacing="0">Validate</text>
+<rect x="1168.0" y="848" width="144.0" height="76" rx="16" fill="#F7F5EF" stroke="#1C1B19" stroke-width="2"/>
+<text x="1240.0" y="894" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="22" font-weight="700" fill="#1C1B19" text-anchor="middle" letter-spacing="0">Test</text>
+<text x="940" y="978" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="18" font-weight="400" fill="#6B675F" text-anchor="middle" letter-spacing="0">Held-out data is kept apart from training (split sizes illustrative)</text>
+<text x="80" y="1118" font-family="Consolas, Menlo, monospace" font-size="16" font-weight="700" fill="#6B675F" text-anchor="start" letter-spacing="3">NOTES</text>
+<rect x="80.0" y="1146" width="625.0" height="210" rx="24" fill="#FFFFFF" stroke="#D9D4C7" stroke-width="2"/>
+<rect x="108.0" y="1176" width="14" height="14" rx="4" fill="#E6E4F7" stroke="#1C1B19" stroke-width="2"/>
+<text x="136.0" y="1190" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="24" font-weight="700" fill="#1C1B19" text-anchor="start" letter-spacing="0">Preprocessing</text>
+<text x="108.0" y="1238.0" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="21" font-weight="400" fill="#6B675F" text-anchor="start" letter-spacing="0">Frames are sampled, faces cropped and resized, and</text>
+<text x="108.0" y="1266.35" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="21" font-weight="400" fill="#6B675F" text-anchor="start" letter-spacing="0">pixel values normalised before training.</text>
+<rect x="735.0" y="1146" width="625.0" height="210" rx="24" fill="#FFFFFF" stroke="#D9D4C7" stroke-width="2"/>
+<rect x="763.0" y="1176" width="14" height="14" rx="4" fill="#E6E4F7" stroke="#1C1B19" stroke-width="2"/>
+<text x="791.0" y="1190" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="24" font-weight="700" fill="#1C1B19" text-anchor="start" letter-spacing="0">Focus</text>
+<text x="763.0" y="1238.0" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="21" font-weight="400" fill="#6B675F" text-anchor="start" letter-spacing="0">The work centred on improving detection accuracy and</text>
+<text x="763.0" y="1266.35" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="21" font-weight="400" fill="#6B675F" text-anchor="start" letter-spacing="0">spotting facial manipulation patterns.</text>
+<rect x="80.0" y="1386" width="625.0" height="210" rx="24" fill="#FFFFFF" stroke="#D9D4C7" stroke-width="2"/>
+<rect x="108.0" y="1416" width="14" height="14" rx="4" fill="#E6E4F7" stroke="#1C1B19" stroke-width="2"/>
+<text x="136.0" y="1430" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="24" font-weight="700" fill="#1C1B19" text-anchor="start" letter-spacing="0">Evaluation</text>
+<text x="108.0" y="1478.0" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="21" font-weight="400" fill="#6B675F" text-anchor="start" letter-spacing="0">Performance is checked on data the model has not</text>
+<text x="108.0" y="1506.35" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="21" font-weight="400" fill="#6B675F" text-anchor="start" letter-spacing="0">seen during training.</text>
+<rect x="735.0" y="1386" width="625.0" height="210" rx="24" fill="#FFFFFF" stroke="#D9D4C7" stroke-width="2"/>
+<rect x="763.0" y="1416" width="14" height="14" rx="4" fill="#E6E4F7" stroke="#1C1B19" stroke-width="2"/>
+<text x="791.0" y="1430" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="24" font-weight="700" fill="#1C1B19" text-anchor="start" letter-spacing="0">Output</text>
+<text x="763.0" y="1478.0" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="21" font-weight="400" fill="#6B675F" text-anchor="start" letter-spacing="0">A label for each input: real or manipulated.</text>
+<text x="720.0" y="1686" font-family="Consolas, Menlo, monospace" font-size="16" font-weight="600" fill="#6B675F" text-anchor="middle" letter-spacing="2">Diagram of the approach · Sreeram Rajesh</text></svg>

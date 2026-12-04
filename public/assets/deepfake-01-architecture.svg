@@ -1,0 +1,106 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1440 1916" width="1440" height="1916"><defs><marker id="ah" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 z" fill="#1C1B19"/></marker></defs><rect width="1440" height="1916" fill="#F7F5EF"/><rect width="1440" height="380" fill="#E6E4F7"/>
+<text x="80" y="100" font-family="Consolas, Menlo, monospace" font-size="18" font-weight="700" fill="#6B675F" text-anchor="start" letter-spacing="3">DEEP LEARNING · COMPUTER VISION</text>
+<text x="80" y="190" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="64" font-weight="700" fill="#1C1B19" text-anchor="start" letter-spacing="0">Deepfake Detection</text>
+<text x="80" y="248.0" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="28" font-weight="400" fill="#6B675F" text-anchor="start" letter-spacing="0">A hybrid CNN + LSTM model that flags manipulated videos and images.</text>
+<rect x="80" y="300" width="103.0" height="44" rx="22" fill="#FFFFFF" stroke="#1C1B19" stroke-width="2"/>
+<text x="131.5" y="329" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="18" font-weight="600" fill="#1C1B19" text-anchor="middle" letter-spacing="0">Python</text>
+<rect x="197.0" y="300" width="145.0" height="44" rx="22" fill="#FFFFFF" stroke="#1C1B19" stroke-width="2"/>
+<text x="269.5" y="329" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="18" font-weight="600" fill="#1C1B19" text-anchor="middle" letter-spacing="0">TensorFlow</text>
+<rect x="356.0" y="300" width="92.5" height="44" rx="22" fill="#FFFFFF" stroke="#1C1B19" stroke-width="2"/>
+<text x="402.25" y="329" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="18" font-weight="600" fill="#1C1B19" text-anchor="middle" letter-spacing="0">Keras</text>
+<rect x="462.5" y="300" width="71.5" height="44" rx="22" fill="#FFFFFF" stroke="#1C1B19" stroke-width="2"/>
+<text x="498.25" y="329" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="18" font-weight="600" fill="#1C1B19" text-anchor="middle" letter-spacing="0">CNN</text>
+<rect x="548.0" y="300" width="82.0" height="44" rx="22" fill="#FFFFFF" stroke="#1C1B19" stroke-width="2"/>
+<text x="589.0" y="329" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="18" font-weight="600" fill="#1C1B19" text-anchor="middle" letter-spacing="0">LSTM</text>
+<text x="80" y="450" font-family="Consolas, Menlo, monospace" font-size="16" font-weight="700" fill="#6B675F" text-anchor="start" letter-spacing="3">PIPELINE</text>
+<rect x="80.0" y="478" width="175.0" height="170" rx="22" fill="#FFFFFF" stroke="#1C1B19" stroke-width="2"/>
+<circle cx="114.0" cy="514" r="17" fill="#E6E4F7" stroke="#1C1B19" stroke-width="2"/>
+<text x="114.0" y="520" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="16" font-weight="700" fill="#1C1B19" text-anchor="middle" letter-spacing="0">1</text>
+<text x="100.0" y="570.0" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="21" font-weight="600" fill="#1C1B19" text-anchor="start" letter-spacing="0">Video or</text>
+<text x="100.0" y="598.35" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="21" font-weight="600" fill="#1C1B19" text-anchor="start" letter-spacing="0">image input</text>
+<line x1="261.0" y1="563" x2="293.0" y2="563" stroke="#1C1B19" stroke-width="3" marker-end="url(#ah)"/>
+<rect x="301.0" y="478" width="175.0" height="170" rx="22" fill="#FFFFFF" stroke="#1C1B19" stroke-width="2"/>
+<circle cx="335.0" cy="514" r="17" fill="#E6E4F7" stroke="#1C1B19" stroke-width="2"/>
+<text x="335.0" y="520" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="16" font-weight="700" fill="#1C1B19" text-anchor="middle" letter-spacing="0">2</text>
+<text x="321.0" y="570.0" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="21" font-weight="600" fill="#1C1B19" text-anchor="start" letter-spacing="0">Frame</text>
+<text x="321.0" y="598.35" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="21" font-weight="600" fill="#1C1B19" text-anchor="start" letter-spacing="0">extraction</text>
+<line x1="482.0" y1="563" x2="514.0" y2="563" stroke="#1C1B19" stroke-width="3" marker-end="url(#ah)"/>
+<rect x="522.0" y="478" width="175.0" height="170" rx="22" fill="#FFFFFF" stroke="#1C1B19" stroke-width="2"/>
+<circle cx="556.0" cy="514" r="17" fill="#E6E4F7" stroke="#1C1B19" stroke-width="2"/>
+<text x="556.0" y="520" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="16" font-weight="700" fill="#1C1B19" text-anchor="middle" letter-spacing="0">3</text>
+<text x="542.0" y="570.0" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="21" font-weight="600" fill="#1C1B19" text-anchor="start" letter-spacing="0">Face</text>
+<text x="542.0" y="598.35" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="21" font-weight="600" fill="#1C1B19" text-anchor="start" letter-spacing="0">detection &amp;</text>
+<text x="542.0" y="626.7" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="21" font-weight="600" fill="#1C1B19" text-anchor="start" letter-spacing="0">crop</text>
+<line x1="703.0" y1="563" x2="735.0" y2="563" stroke="#1C1B19" stroke-width="3" marker-end="url(#ah)"/>
+<rect x="743.0" y="478" width="175.0" height="170" rx="22" fill="#FFFFFF" stroke="#1C1B19" stroke-width="2"/>
+<circle cx="777.0" cy="514" r="17" fill="#E6E4F7" stroke="#1C1B19" stroke-width="2"/>
+<text x="777.0" y="520" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="16" font-weight="700" fill="#1C1B19" text-anchor="middle" letter-spacing="0">4</text>
+<text x="763.0" y="570.0" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="21" font-weight="600" fill="#1C1B19" text-anchor="start" letter-spacing="0">CNN feature</text>
+<text x="763.0" y="598.35" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="21" font-weight="600" fill="#1C1B19" text-anchor="start" letter-spacing="0">extractor</text>
+<line x1="924.0" y1="563" x2="956.0" y2="563" stroke="#1C1B19" stroke-width="3" marker-end="url(#ah)"/>
+<rect x="964.0" y="478" width="175.0" height="170" rx="22" fill="#FFFFFF" stroke="#1C1B19" stroke-width="2"/>
+<circle cx="998.0" cy="514" r="17" fill="#E6E4F7" stroke="#1C1B19" stroke-width="2"/>
+<text x="998.0" y="520" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="16" font-weight="700" fill="#1C1B19" text-anchor="middle" letter-spacing="0">5</text>
+<text x="984.0" y="570.0" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="21" font-weight="600" fill="#1C1B19" text-anchor="start" letter-spacing="0">LSTM over</text>
+<text x="984.0" y="598.35" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="21" font-weight="600" fill="#1C1B19" text-anchor="start" letter-spacing="0">frames</text>
+<line x1="1145.0" y1="563" x2="1177.0" y2="563" stroke="#1C1B19" stroke-width="3" marker-end="url(#ah)"/>
+<rect x="1185.0" y="478" width="175.0" height="170" rx="22" fill="#FFFFFF" stroke="#1C1B19" stroke-width="2"/>
+<circle cx="1219.0" cy="514" r="17" fill="#E6E4F7" stroke="#1C1B19" stroke-width="2"/>
+<text x="1219.0" y="520" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="16" font-weight="700" fill="#1C1B19" text-anchor="middle" letter-spacing="0">6</text>
+<text x="1205.0" y="570.0" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="21" font-weight="600" fill="#1C1B19" text-anchor="start" letter-spacing="0">Real / fake</text>
+<text x="1205.0" y="598.35" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="21" font-weight="600" fill="#1C1B19" text-anchor="start" letter-spacing="0">label</text>
+<rect x="80" y="708" width="1280" height="520" rx="28" fill="#FFFFFF" stroke="#1C1B19" stroke-width="2"/><text x="112" y="754" font-family="Consolas, Menlo, monospace" font-size="16" font-weight="700" fill="#6B675F" text-anchor="start" letter-spacing="3">HYBRID MODEL · SPATIAL + TEMPORAL</text>
+<rect x="130" y="828" width="170" height="220" rx="12" fill="#F7F5EF" stroke="#1C1B19" stroke-width="2"/>
+<rect x="148" y="846" width="170" height="220" rx="12" fill="#F7F5EF" stroke="#1C1B19" stroke-width="2"/>
+<rect x="166" y="864" width="170" height="220" rx="12" fill="#F7F5EF" stroke="#1C1B19" stroke-width="2"/>
+<rect x="184" y="882" width="170" height="220" rx="12" fill="#F7F5EF" stroke="#1C1B19" stroke-width="2"/>
+<circle cx="269" cy="968" r="46" fill="none" stroke="#1C1B19" stroke-width="2" stroke-dasharray="6 6"/>
+<text x="260" y="1138" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="20" font-weight="600" fill="#6B675F" text-anchor="middle" letter-spacing="0">Face crops per frame</text>
+<line x1="360" y1="963" x2="430" y2="963" stroke="#1C1B19" stroke-width="3" marker-end="url(#ah)"/>
+<rect x="450" y="843.0" width="34" height="240" rx="8" fill="#E6E4F7" stroke="#1C1B19" stroke-width="2"/>
+<rect x="512" y="863.0" width="34" height="200" rx="8" fill="#E6E4F7" stroke="#1C1B19" stroke-width="2"/>
+<rect x="574" y="883.0" width="34" height="160" rx="8" fill="#E6E4F7" stroke="#1C1B19" stroke-width="2"/>
+<rect x="636" y="903.0" width="34" height="120" rx="8" fill="#E6E4F7" stroke="#1C1B19" stroke-width="2"/>
+<rect x="698" y="923.0" width="34" height="80" rx="8" fill="#E6E4F7" stroke="#1C1B19" stroke-width="2"/>
+<text x="590" y="1138" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="20" font-weight="600" fill="#6B675F" text-anchor="middle" letter-spacing="0">CNN · spatial features</text>
+<line x1="770" y1="963" x2="830" y2="963" stroke="#1C1B19" stroke-width="3" marker-end="url(#ah)"/>
+<rect x="850" y="913" width="96" height="100" rx="18" fill="#F7F5EF" stroke="#1C1B19" stroke-width="2"/>
+<text x="898" y="970" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="18" font-weight="700" fill="#1C1B19" text-anchor="middle" letter-spacing="0">LSTM</text>
+<line x1="948" y1="963" x2="976" y2="963" stroke="#1C1B19" stroke-width="3" marker-end="url(#ah)"/>
+<rect x="980" y="913" width="96" height="100" rx="18" fill="#F7F5EF" stroke="#1C1B19" stroke-width="2"/>
+<text x="1028" y="970" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="18" font-weight="700" fill="#1C1B19" text-anchor="middle" letter-spacing="0">LSTM</text>
+<line x1="1078" y1="963" x2="1106" y2="963" stroke="#1C1B19" stroke-width="3" marker-end="url(#ah)"/>
+<rect x="1110" y="913" width="96" height="100" rx="18" fill="#F7F5EF" stroke="#1C1B19" stroke-width="2"/>
+<text x="1158" y="970" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="18" font-weight="700" fill="#1C1B19" text-anchor="middle" letter-spacing="0">LSTM</text>
+<text x="1035" y="1138" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="20" font-weight="600" fill="#6B675F" text-anchor="middle" letter-spacing="0">LSTM · temporal patterns</text>
+<line x1="1235" y1="963" x2="1275" y2="963" stroke="#1C1B19" stroke-width="3" marker-end="url(#ah)"/>
+<rect x="1280" y="883" width="56" height="60" rx="14" fill="#FFFFFF" stroke="#1C1B19" stroke-width="2"/>
+<text x="1308" y="920" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="22" font-weight="700" fill="#1C1B19" text-anchor="middle" letter-spacing="0">R</text>
+<rect x="1280" y="983" width="56" height="60" rx="14" fill="#E6E4F7" stroke="#1C1B19" stroke-width="2"/>
+<text x="1308" y="1020" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="22" font-weight="700" fill="#1C1B19" text-anchor="middle" letter-spacing="0">F</text>
+<text x="1308" y="1138" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="20" font-weight="600" fill="#6B675F" text-anchor="middle" letter-spacing="0">Label</text>
+<text x="80" y="1308" font-family="Consolas, Menlo, monospace" font-size="16" font-weight="700" fill="#6B675F" text-anchor="start" letter-spacing="3">NOTES</text>
+<rect x="80.0" y="1336" width="625.0" height="210" rx="24" fill="#FFFFFF" stroke="#D9D4C7" stroke-width="2"/>
+<rect x="108.0" y="1366" width="14" height="14" rx="4" fill="#E6E4F7" stroke="#1C1B19" stroke-width="2"/>
+<text x="136.0" y="1380" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="24" font-weight="700" fill="#1C1B19" text-anchor="start" letter-spacing="0">Spatial features</text>
+<text x="108.0" y="1428.0" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="21" font-weight="400" fill="#6B675F" text-anchor="start" letter-spacing="0">The CNN looks inside each frame for blending edges,</text>
+<text x="108.0" y="1456.35" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="21" font-weight="400" fill="#6B675F" text-anchor="start" letter-spacing="0">texture artefacts and other facial manipulation</text>
+<text x="108.0" y="1484.7" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="21" font-weight="400" fill="#6B675F" text-anchor="start" letter-spacing="0">traces.</text>
+<rect x="735.0" y="1336" width="625.0" height="210" rx="24" fill="#FFFFFF" stroke="#D9D4C7" stroke-width="2"/>
+<rect x="763.0" y="1366" width="14" height="14" rx="4" fill="#E6E4F7" stroke="#1C1B19" stroke-width="2"/>
+<text x="791.0" y="1380" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="24" font-weight="700" fill="#1C1B19" text-anchor="start" letter-spacing="0">Temporal features</text>
+<text x="763.0" y="1428.0" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="21" font-weight="400" fill="#6B675F" text-anchor="start" letter-spacing="0">The LSTM reads the sequence of frame features to</text>
+<text x="763.0" y="1456.35" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="21" font-weight="400" fill="#6B675F" text-anchor="start" letter-spacing="0">catch flicker and inconsistencies that appear over</text>
+<text x="763.0" y="1484.7" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="21" font-weight="400" fill="#6B675F" text-anchor="start" letter-spacing="0">time.</text>
+<rect x="80.0" y="1576" width="625.0" height="210" rx="24" fill="#FFFFFF" stroke="#D9D4C7" stroke-width="2"/>
+<rect x="108.0" y="1606" width="14" height="14" rx="4" fill="#E6E4F7" stroke="#1C1B19" stroke-width="2"/>
+<text x="136.0" y="1620" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="24" font-weight="700" fill="#1C1B19" text-anchor="start" letter-spacing="0">Why hybrid</text>
+<text x="108.0" y="1668.0" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="21" font-weight="400" fill="#6B675F" text-anchor="start" letter-spacing="0">A frame-only model misses motion cues; combining</text>
+<text x="108.0" y="1696.35" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="21" font-weight="400" fill="#6B675F" text-anchor="start" letter-spacing="0">both views gives the classifier more signal to work</text>
+<text x="108.0" y="1724.7" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="21" font-weight="400" fill="#6B675F" text-anchor="start" letter-spacing="0">with.</text>
+<rect x="735.0" y="1576" width="625.0" height="210" rx="24" fill="#FFFFFF" stroke="#D9D4C7" stroke-width="2"/>
+<rect x="763.0" y="1606" width="14" height="14" rx="4" fill="#E6E4F7" stroke="#1C1B19" stroke-width="2"/>
+<text x="791.0" y="1620" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="24" font-weight="700" fill="#1C1B19" text-anchor="start" letter-spacing="0">Built with</text>
+<text x="763.0" y="1668.0" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="21" font-weight="400" fill="#6B675F" text-anchor="start" letter-spacing="0">Model defined, trained and evaluated in TensorFlow</text>
+<text x="763.0" y="1696.35" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="21" font-weight="400" fill="#6B675F" text-anchor="start" letter-spacing="0">with the Keras API.</text>
+<text x="720.0" y="1876" font-family="Consolas, Menlo, monospace" font-size="16" font-weight="600" fill="#6B675F" text-anchor="middle" letter-spacing="2">Diagram of the approach · Sreeram Rajesh</text></svg>
